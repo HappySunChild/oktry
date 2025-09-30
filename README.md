@@ -1,6 +1,8 @@
 # oktry
 Rust-like results for Luau
 
+If you're already pretty familiar with Rust's Results, then you pretty much already know how to use these. (No there isn't a '?' operator)
+
 ## Usage Example
 ```luau
 local oktry = require "path/to/oktry"
