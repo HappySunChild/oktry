@@ -1,0 +1,15 @@
+{
+	"name": "oktry",
+	"tree": {
+		"$className": "DataModel",
+		"ServerScriptService": {
+			"$ignoreUnknownInstances": true,
+			"oktry": {
+				"$path": "src"
+			},
+			"tests": {
+				"$path": "dev"
+			}
+		}
+	}
+}
