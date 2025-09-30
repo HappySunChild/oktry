@@ -1,7 +1,7 @@
 # oktry
 Rust-like results for Luau
 
-If you're already pretty familiar with Rust's Results, then you pretty much already know how to use these. (No there isn't a '?' operator)
+If you're already pretty familiar with Rust's [`Results`](https://doc.rust-lang.org/std/result/enum.Result.html), then you pretty much already know how to use them. (No there isn't a '?' operator)
 
 ## Usage Example
 ```luau
